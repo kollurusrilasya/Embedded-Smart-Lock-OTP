@@ -23,15 +23,6 @@ The system is built using ESP8266 and Arduino Nano with WiFi-enabled email OTP d
 - WiFiClientSecure
 - IoT
 
-## Components Used
-- ESP8266 NodeMCU
-- Arduino Nano
-- I2C LCD 16x2
-- 4x4 Membrane Keypad
-- Buzzer
-- Servo Motor
-- Power Bank
-
 ## Team Members
 - Kolluru Sri Lasya
 - Valluri Tejaswi
@@ -39,6 +30,3 @@ The system is built using ESP8266 and Arduino Nano with WiFi-enabled email OTP d
 - Senapathi Lalith Chandra
 - Mandava Harshini
 - B Nikil Kumar
-
-## Project Report
-The detailed project report is available in the docs folder.
